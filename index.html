@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-vote-yea"></i>
+                <span>VoteHub</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="votes.html" class="nav-link">Active Polls</a>
+                <a href="results.html" class="nav-link">Results</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="login.html" class="nav-link nav-logout" id="logoutBtn">Logout</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to VoteHub</h1>
+            <p>Your Secure Online Voting Platform</p>
+            <p class="subtitle">Participate in real-time polls and make your voice heard</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="navigateTo('votes.html')">Start Voting</button>
+                <button class="btn btn-secondary" onclick="navigateTo('profile.html')">View Profile</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <i class="fas fa-hands-praying"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose VoteHub?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-lock"></i>
+                <h3>Secure & Private</h3>
+                <p>Your votes are encrypted and protected with Firebase authentication</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-pie"></i>
+                <h3>Real-time Results</h3>
+                <p>Watch voting results update in real-time as votes are cast</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Mobile Friendly</h3>
+                <p>Access from any device - desktop, tablet, or smartphone</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Community Driven</h3>
+                <p>Participate in meaningful polls with your community</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast & Reliable</h3>
+                <p>Powered by Firebase for instant data synchronization</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bar-chart"></i>
+                <h3>Detailed Analytics</h3>
+                <p>View comprehensive voting statistics and trends</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Active Polls Preview -->
+    <section class="polls-preview">
+        <h2>Active Polls</h2>
+        <div class="polls-container" id="pollsPreview">
+            <p class="loading">Loading polls...</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About VoteHub</h4>
+                <p>A secure and transparent online voting platform for communities</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="votes.html">Polls</a></li>
+                    <li><a href="results.html">Results</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@votehub.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 VoteHub. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <!-- Firebase Configuration -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-database.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
